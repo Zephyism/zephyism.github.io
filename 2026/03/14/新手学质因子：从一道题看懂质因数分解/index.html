@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh" >
+<head>
+    <meta charset="utf-8">
+<meta name="renderer" content="webkit">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+
+
+    <link rel="dns-prefetch" //cdn.jsdelivr.net>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/css/mdui.min.css">
+
+
+
+
+
+<meta name="theme-color" content="#3F51B5">
+
+
+<style>
+    html,body{scroll-behavior:smooth;min-height:100vh}
+    blockquote>strong>a{word-break:break-all}
+    .mdui-hoverable:hover,.mdui-hoverable:focus{-webkit-box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;}
+    .mdui-card-primary-title a{text-decoration:none !important}
+    .page-number{display:none !important}
+    .mdui-container-fluid{transition:opacity .4s}
+    
+        body{background-color: #f6f6f6}
+
+    
+</style>
+    
+    <title>新手学质因子：从一道题看懂质因数分解 | MIN</title>
+    <link rel="canonical" href="http://example.com/2026/03/14/%E6%96%B0%E6%89%8B%E5%AD%A6%E8%B4%A8%E5%9B%A0%E5%AD%90%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%81%93%E9%A2%98%E7%9C%8B%E6%87%82%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3/">
+    <meta name="description" content="新手学质因子：从一道题看懂质因数分解一、记录一道题： 题目要求是：给定正整数 n≥2 ,求最小的正整数 k ,使得 k^n^ 必须包含 n 作为它的约数。 如果没有了解过质因数，那么对于这道题可能毫无思路，所以这篇文章将详细讲解关于质因子的概念以及简单使用。 二、首先了解一下什么是质因子 前置知识：算数基本定理 任何一个大于1的自然数 ，如果N不为质数，都可以唯一分解成有限个质数的乘积 N&amp;#x3">
+<meta property="og:type" content="article">
+<meta property="og:title" content="新手学质因子：从一道题看懂质因数分解">
+<meta property="og:url" content="http://example.com/2026/03/14/%E6%96%B0%E6%89%8B%E5%AD%A6%E8%B4%A8%E5%9B%A0%E5%AD%90%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%81%93%E9%A2%98%E7%9C%8B%E6%87%82%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3/index.html">
+<meta property="og:site_name" content="MIN">
+<meta property="og:description" content="新手学质因子：从一道题看懂质因数分解一、记录一道题： 题目要求是：给定正整数 n≥2 ,求最小的正整数 k ,使得 k^n^ 必须包含 n 作为它的约数。 如果没有了解过质因数，那么对于这道题可能毫无思路，所以这篇文章将详细讲解关于质因子的概念以及简单使用。 二、首先了解一下什么是质因子 前置知识：算数基本定理 任何一个大于1的自然数 ，如果N不为质数，都可以唯一分解成有限个质数的乘积 N&amp;#x3">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-03-14T03:38:46.000Z">
+<meta property="article:modified_time" content="2026-03-14T03:45:00.540Z">
+<meta property="article:author" content="MIN">
+<meta property="article:tag" content="质因数分解，数论，入门">
+<meta name="twitter:card" content="summary">
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body class="mdui-theme-primary-indigo mdui-theme-accent-pink mdui-appbar-with-toolbar ">
+    <div class="mdui-theme-layout-light">
+    <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
+    <div class="mdui-toolbar">
+        <button mdui-drawer="{target: '.mdui-drawer'}" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">menu</i></button>
+        <a href="/" class="mdui-typo-title">MIN</a>
+        <div class="mdui-toolbar-spacer"></div>
+        
+        <a href="/search/" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">search</i></a>
+        
+    </div>
+</header>
+    <aside class="mdui-drawer mdui-drawer-close">
+    <nav class="mdui-list" mdui-collapse="{accordion: true}">
+        <a href="#" class="mdui-list-item mdui-ripple h-card">
+            <div class="mdui-list-item-avatar">
+                
+                <i class="mdui-color-theme-primary mdui-icon material-icons">person</i>
+                
+            </div>
+            <div class="mdui-list-item-content p-name">MIN</div>
+            <span style="display:none" class="u-url u-uid">http://example.com</span>
+        </a>
+        <div class="mdui-divider"></div>
+        
+        <a href="/" class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">home</i>
+            <div class="mdui-list-item-content">主页</div>
+        </a>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">inbox</i>
+                <div class="mdui-list-item-content">归档</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/archives/2026/03/">三月 2026</a>
+            </div>
+        </div>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">apps</i>
+                <div class="mdui-list-item-content">分类</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/categories/%E7%AE%97%E6%B3%95%E7%AB%9E%E8%B5%9B%EF%BC%8C%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95/">算法竞赛，基础算法</a>
+            </div>
+        </div>
+        
+    </nav>
+    <div class="mdui-divider"></div>
+    <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
+        <p class="mdui-m-b-0">
+            
+            ©
+            2026 MIN<br>
+            
+            Powered by <a href="https://hexo.io/" rel="noreferrer" target="_blank">Hexo</a><br>
+            
+            Theme - <a href="https://github.com/kwaa/hexo-theme-m" rel="noreferrer" target="_blank"
+                mdui-tooltip="{position:'right', content: 'by 藍+85CD'}">M</a></p>
+            
+    </footer>
+</aside>
+    </div>
+    <div class="mdui-container-fluid mdui-center" style="max-width:720px">
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" >新手学质因子：从一道题看懂质因数分解</a>
+        <a class="p-author h-card" style="display:none" href="http://example.com">MIN</a>
+        
+        <small> <a class="mdui-text-color-theme-text category-link" href="/categories/%E7%AE%97%E6%B3%95%E7%AB%9E%E8%B5%9B%EF%BC%8C%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95/">算法竞赛，基础算法</a></small>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        
+        <span><a class="tag-none-link" href="/tags/%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3%EF%BC%8C%E6%95%B0%E8%AE%BA%EF%BC%8C%E5%85%A5%E9%97%A8/" rel="tag">质因数分解，数论，入门</a></span>
+        <span>-</span>
+        <time class="dt-published" mdui-tooltip="{content:'创建时间：2026-03-14 11:38<br>最后更新时间：2026-03-14 11:45'}" datetime="2026-03-14T03:38:46.000Z">2026-03-14</time>
+        <span>-</span>
+        
+            <span>2026/03/14/新手学质因子：从一道题看懂质因数分解/</span>
+        
+    </div>
+</div>
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><h1 id="新手学质因子：从一道题看懂质因数分解"><a href="#新手学质因子：从一道题看懂质因数分解" class="headerlink" title="新手学质因子：从一道题看懂质因数分解"></a>新手学质因子：从一道题看懂质因数分解</h1><p><strong>一、记录一道题：</strong></p>
+<p>题目要求是：给定正整数 n≥2 ,求最小的正整数 k ,使得 k^n^ 必须包含 n 作为它的约数。</p>
+<p>如果没有了解过质因数，那么对于这道题可能毫无思路，所以这篇文章将详细讲解关于质因子的概念以及简单使用。</p>
+<p><strong>二、首先了解一下什么是质因子</strong></p>
+<p><strong>前置知识：算数基本定理</strong></p>
+<p>任何一个大于1的自然数 ，如果N不为质数，都可以唯一分解成有限个质数的乘积 N&#x3D;P<del>1</del>^a1^P<del>2</del>^a2^…P<del>n</del>^an^ ，这里P<del>1</del>&lt;P<del>2</del>&lt;…&lt;P<del>3</del> 均为质数（也就是N的质因子），其诸指数a<del>i</del> 是正整数。</p>
+<p><strong>由此定理，我们可以推导出一个数n所有质因子的求解思路：</strong></p>
+<p><strong>1）求解前提</strong></p>
+<p>仅针对<strong>大于1的自然数</strong>（1没有质因子，0和负数不讨论质因子）</p>
+<p><strong>2）核心求解步骤</strong></p>
+<p>1、最小的质数2开始试除</p>
+<ul>
+<li>2 是唯一的偶质数，先单独处理能减少后续循环次数；</li>
+<li>操作：如果 n 能被 2 整除，说明 2 是 n 的质因子；循环除以 2 直到无法整除（消去 2 的所有幂次）；</li>
+<li>示例：分解 n&#x3D;120，120÷2&#x3D;60→60÷2&#x3D;30→30÷2&#x3D;15，此时消去所有 2 的幂次，剩余 n&#x3D;15，质因子记录 [2,2,2]。</li>
+</ul>
+<p>2、遍历奇数试除（从 3 开始，步长 2）</p>
+<ul>
+<li>逻辑：3 及以上的质数都是奇数，因此只需遍历奇数（无需遍历偶数）；</li>
+<li>关键澄清：<ul>
+<li>无需担心遍历到 “非质数的奇数”（比如 9、15）—— 因为剩余的 n 已经被前面的质因子（2、3 等）除干净，非质数的奇数无法整除剩余 n（比如剩余 n&#x3D;15 时，遍历到 9，15÷9 余 6，无法整除）；</li>
+<li>核心前提：必须从小到大试除，若反过来从大到小试除，非质数可能整除剩余 n（比如先试 9，再试 3，就会误判）；</li>
+<li>示例：剩余 n&#x3D;15，遍历到 3 时，15÷3&#x3D;5，消去所有 3 的幂次，剩余 n&#x3D;5，质因子记录新增 [3]。</li>
+</ul>
+</li>
+</ul>
+<p>3、循环终止条件：试除数的平方 &gt; 剩余 n</p>
+<ul>
+<li>数学原理：若质数 a 是 n 的因子且 a&gt;$\sqrt{n}$ ,则对应的另一个因子 b&#x3D;n&#x2F;a 必然 b&lt;$\sqrt{n}$ (因为 a*b &#x3D; n → b &#x3D; n&#x2F;a &lt; n&#x2F;$\sqrt{n}$ &#x3D; $\sqrt{n}$)</li>
+<li>通俗理解：大于 $\sqrt{n}$ ​的因子，其 “搭档因子” 一定在前面的循环中被处理过了，因此无需继续试除；</li>
+<li>示例：剩余 n&#x3D;5，试除数 i&#x3D;5 时， i^2^&#x3D;25&gt;5，循环终止。</li>
+</ul>
+<p>4、处理最后剩余的 n</p>
+<ul>
+<li>逻辑：若循环结束后 n&gt;1，根据算术基本定理，此时 n 一定是质数（因为没有小于等于$\sqrt{n}$​的因子，无法分解为两个 &gt; 1 的数相乘）；</li>
+<li>示例：剩余 n&#x3D;5&gt;1，因此 5 是最后一个质因子，最终质因子列表为 [2,2,2,3,5]；</li>
+<li>特殊情况：若 n&#x3D;1，说明所有质因子已分解完毕（比如 n&#x3D;8，分解后 n&#x3D;1，无剩余质因子）。</li>
+</ul>
+<p><strong>3）由此得出c++函数代码</strong></p>
+<figure class="highlight c++"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"><span class="function">vector&lt;ll&gt; <span class="title">getPrimeFactors</span><span class="params">(ll n)</span> </span>&#123;</span><br><span class="line">    vector&lt;ll&gt; factors; <span class="comment">// 存储所有质因子（含重复）</span></span><br><span class="line">    <span class="keyword">if</span> (n &lt;= <span class="number">1</span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> factors; <span class="comment">// 1及以下无质因子，返回空列表</span></span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 第一步：处理唯一的偶质数2</span></span><br><span class="line">    <span class="keyword">while</span> (n % <span class="number">2</span> == <span class="number">0</span>) &#123;</span><br><span class="line">        factors.<span class="built_in">push_back</span>(<span class="number">2</span>);</span><br><span class="line">        n /= <span class="number">2</span>; <span class="comment">// 消去所有2的幂次</span></span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 第二步：处理所有奇质因子（从3开始，步长2）</span></span><br><span class="line">    <span class="keyword">for</span> (ll i = <span class="number">3</span>; i * i &lt;= n; i += <span class="number">2</span>) &#123;</span><br><span class="line">        <span class="keyword">while</span> (n % i == <span class="number">0</span>) &#123;</span><br><span class="line">            factors.<span class="built_in">push_back</span>(i);</span><br><span class="line">            n /= i; <span class="comment">// 消去所有i的幂次</span></span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 第三步：剩余的n&gt;1则是最后一个质因子</span></span><br><span class="line">    <span class="keyword">if</span> (n &gt; <span class="number">1</span>) &#123;</span><br><span class="line">        factors.<span class="built_in">push_back</span>(n);</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> factors;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p><strong>三、回归题目</strong></p>
+<p>了解了什么是质因子，那么跟本题的求解又有什么关系呢？</p>
+<p><strong>1）算数基本定理</strong></p>
+<p>若我们的知识库中有这个概念，那么遇到求解需要因子的数 n 时，脑子里不难得出 n&#x3D;P<del>1</del>^a1^P<del>2</del>^a2^…P<del>n</del>^an^，像这样将n进行分解，看起来舒服多了</p>
+<p><strong>2）从“约数”定义推导k的约束</strong></p>
+<p>若 k^n^ 必须包含 n 作为它的约数，则 k^n^ 的质因数分解必须完全包含 n 的质因数分解：</p>
+<ul>
+<li>k 必须包含 n 的所有质因子p<del>1</del>,p<del>2</del>,…,p<del>m</del> （否则k^n^里根本没有这些质数，不可能整除 n）;</li>
+<li>对每个质因子p<del>i</del>，k^n^ 中 p<del>i</del> 的指数至少等于 n 中 p<del>i</del> 的指数 a<del>i</del>。</li>
+</ul>
+<p>设 k 的质因数分解为：k &#x3D; p<del>1</del>^b1^ p<del>2</del>^b2^… p<del>m</del>^bm^ q<del>1</del>^c1^… （q<del>j</del> 是额外的质因子）</p>
+<p>则 k^n^ 中 p<del>i</del> 的指数为 n * b<del>i</del> ，必须满足：n * b<del>i</del>  ≥  a<del>i</del>   ∀i</p>
+<p><strong>3）求最小 k : 让每个 b<del>i</del> 取最小值</strong></p>
+<p>要让 k 最小，只需：</p>
+<ul>
+<li>不引入额外质因子；</li>
+<li>对每个 p<del>i</del> ，取满足 n * b<del>i</del>  ≥  a<del>i</del> 的最小正整数 b<del>i</del>。<ul>
+<li>在本题 n ≤ 10^9^ 的约束下，a<del>i</del> ≤ log<del>2</del>n ≤ 30，永远满足 a<del>i</del> ≤ n，所以 b<del>i</del> &#x3D; 1。</li>
+</ul>
+</li>
+</ul>
+<p>因此，最小 k 为：**k &#x3D; p<del>1</del>^1^ P<del>2</del>^2^ … P<del>m</del>^m^ **，也就是 n 的所有不同质因子的乘积。</p>
+<p><strong>四、质因子的核心用途</strong></p>
+<p>质因子是数论的基石，几乎所有和 “整除、约数、倍数、最大公约数、最小公倍数” 相关的问题，都可以通过质因数分解来解决。下列问题都可以往这方面考虑：</p>
+<ul>
+<li>求约数相关问题</li>
+<li>求最大公约数（GCD）和最小公倍数（LCM）</li>
+<li>判断互质 &#x2F; 简化分数</li>
+<li>判断完全平方数 &#x2F; 立方数</li>
+<li>欧拉函数（φ(n)）</li>
+<li>莫比乌斯函数（μ(n)）</li>
+<li>快速幂运算与模运算优化</li>
+<li>判断质数 &#x2F; 分解大数</li>
+</ul>
+<p>以上例子就不过多介绍了，遇到具体问题再具体分析吧，希望能和大家一起进步！</p>
+</main>
+        
+        <blockquote class="mdui-m-x-0 mdui-m-t-4">
+    <strong>
+        作者：<a href="#">MIN</a><br>
+        链接：<a href="http://example.com/2026/03/14/%E6%96%B0%E6%89%8B%E5%AD%A6%E8%B4%A8%E5%9B%A0%E5%AD%90%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%81%93%E9%A2%98%E7%9C%8B%E6%87%82%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3/">http://example.com/2026/03/14/%E6%96%B0%E6%89%8B%E5%AD%A6%E8%B4%A8%E5%9B%A0%E5%AD%90%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%81%93%E9%A2%98%E7%9C%8B%E6%87%82%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3/</a><br>
+        
+            本文采用 <a rel="license noopener" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 进行许可。
+        
+    </strong>
+</blockquote>
+        
+    </div>
+    
+</article>
+
+<nav class="mdui-theme-layout-light mdui-color-transparent mdui-row mdui-m-b-2">
+    
+        <div class="mdui-col-xs-12 mdui-m-b-2">
+            <span disabled class="extend prev mdui-btn mdui-ripple mdui-float-left" rel="prev">
+                <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>
+            </span>
+        </div>
+    
+        <div class="mdui-col-xs-12">
+            <a class="extend next mdui-btn mdui-ripple mdui-float-right mdui-text-truncate" rel="next"
+                style="max-width: 100%" href="/2026/03/13/hello-world/">
+                <i class="mdui-icon mdui-icon-right material-icons">arrow_forward</i>Hello World
+            </a>
+        </div>
+    
+</nav>
+
+    </div>
+    <a href="#" class="mdui-fab mdui-fab-fixed mdui-hidden-xs mdui-color-theme-accent mdui-ripple"><i class="mdui-icon material-icons">keyboard_arrow_up</i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/js/mdui.min.js"></script>
+
+
+<script>
+    var $ = mdui.$;
+    function init(){
+        //
+    }
+    window.addEventListener("load", () => {
+        //
+        init()
+    }, {once: true});
+</script>
+
+</body>
+</html>
